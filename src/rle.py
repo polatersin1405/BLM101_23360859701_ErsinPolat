@@ -1,8 +1,6 @@
 # RLE (Run-Length Encoding) sikistirma algoritmasi
 
 def encode(text):
-    # Bu fonksiyon metni RLE ile sikistirir
-    result = ""
     count = 1
 
     for i in range(len(text)):
