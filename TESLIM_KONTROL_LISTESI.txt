@@ -1,0 +1,12 @@
+TESLIM KONTROL LISTESI
+
+1. VS Code ile proje klasorunu acin.
+2. Terminali proje ana klasorunde acin.
+3. Programi calistirin: python3 src/ppm_generator.py
+4. Uc desen turunu da deneyin; dosyalar ornek_ciktilar/ klasorune kaydedilir.
+5. Testleri calistirin: python3 tests/test_ppm_generator.py
+6. GitHub'da PUBLIC su isimle repo olusturun:
+   BLM101_23360859701_ErsinPolat
+7. README.md, sunum.pdf, src/, tests/ ve ornek_ciktilar/ klasorlerini yukleyin.
+8. Gizli sekmede repo erisimini kontrol edin.
+9. Yalnizca GitHub repo baglantisini e-Kampus'teki odev alanina yapistirip kaydedin.
