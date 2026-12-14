@@ -1,14 +1,11 @@
 """
 BLM101 Bilgisayar Muhendisligine Giris - Donem Projesi
-Proje 2: Python ile PPM Formatinda Gorsel Uretici (Pixel Art Generator)
-
 Ogrenci: Ersin Polat
 Ogrenci No: 23360859701
-
 Program, kullanicinin sectigi desene (satranc, cizgili, gradyan) gore
 metin tabanli P3 turunde bir .ppm resim dosyasi uretir.
-Piksel yapisi: pikseller[satir][sutun] = (R, G, B), her biri 0-255.
-"""
+
+
 
 from pathlib import Path
 import re
