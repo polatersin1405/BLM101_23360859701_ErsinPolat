@@ -1,4 +1,4 @@
-"""Temel desen, girdi doğrulama ve PPM yazma fonksiyonları için kontroller."""
+Temel desen, girdi doğrulama ve PPM yazma fonksiyonları için kontroller
 import builtins
 import tempfile
 from pathlib import Path
